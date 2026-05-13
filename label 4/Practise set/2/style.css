@@ -1,0 +1,13 @@
+#div1{
+    background-color: cyan;
+    width: 600px;
+    height: 600px;
+
+}
+#div2{
+    background-color: black;
+    color: azure;
+    width: 300px;
+    height: 300px;
+    justify-content: center ;
+}

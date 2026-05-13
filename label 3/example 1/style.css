@@ -1,0 +1,13 @@
+#box1{
+    background-color: green;
+    height: 100px;
+    width: 200px;
+    font-size: medium;
+}
+#box2{
+    background-color: orange;
+    height: 50px;
+    
+    font-size: 2em;
+    width: 100vw;
+}
